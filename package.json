@@ -1,6 +1,6 @@
 {
   "name": "@balena/env-parsing",
-  "version": "1.3.34",
+  "version": "1.3.35",
   "description": "A collection of utilities to simplify/standardize env var parsing",
   "main": "build/index.js",
   "types": "build/index.d.ts",
@@ -47,6 +47,6 @@
     ]
   },
   "versionist": {
-    "publishedAt": "2026-12-13T11:57:31.835Z"
+    "publishedAt": "2026-12-19T01:03:37.996Z"
   }
 }
